@@ -1,0 +1,110 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    min-height: 100vh;
+    padding: 30px 15px;
+}
+
+.container {
+    background: white;
+    max-width: 600px;
+    margin: auto;
+    padding: 30px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+}
+
+h1 {
+    color: #5b4bc4;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    color: #777;
+    margin-bottom: 25px;
+}
+
+.flashcard {
+    background: #eeeaff;
+    padding: 40px 20px;
+    border-radius: 12px;
+    margin-bottom: 20px;
+    min-height: 190px;
+}
+
+.flashcard h3 {
+    color: #6254cf;
+    margin-bottom: 20px;
+}
+
+.flashcard p {
+    font-size: 21px;
+    margin-bottom: 20px;
+}
+
+button {
+    background: #6254cf;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 7px;
+    cursor: pointer;
+    margin: 5px;
+}
+
+button:hover {
+    background: #4638a8;
+}
+
+.navigation {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+h2 {
+    margin: 20px 0;
+    color: #333;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0;
+    border: 1px solid #ccc;
+    border-radius: 7px;
+    font-size: 15px;
+}
+
+textarea {
+    min-height: 80px;
+    resize: vertical;
+}
+
+.card-item {
+    background: #f5f3ff;
+    padding: 12px;
+    margin-top: 10px;
+    border-radius: 8px;
+    text-align: left;
+    overflow-wrap: anywhere;
+}
+
+.card-item button {
+    padding: 8px 12px;
+}
+
+@media (max-width: 480px) {
+    .container {
+        padding: 20px 14px;
+    }
+}
